@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Mind Kursu - ŞOK ENDİRİMLƏR</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            overflow-x: hidden;
+        }
+        .hero-gradient {
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        .pulse-button {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(102, 126, 234, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(102, 126, 234, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(102, 126, 234, 0); }
+        }
+        .feature-icon {
+            background: linear-gradient(90deg, #f093fb 0%, #f5576c 100%);
+        }
+        .discount-badge {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: linear-gradient(90deg, #ff5858 0%, #f09819 100%);
+        }
+        .countdown-box {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Header -->
+    <header class="hero-gradient text-white py-6 px-4 md:px-8 shadow-xl">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-3 mb-4 md:mb-0">
+                <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
+                    <i class="fas fa-graduation-cap text-purple-700 text-2xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-3xl md:text-4xl font-bold">Bright Mind Kursu</h1>
+                    <p class="text-lg opacity-90">Gələcəyinizi qururuq</p>
+                </div>
+            </div>
+            <div class="text-center md:text-right">
+                <div class="text-2xl font-bold bg-white text-purple-700 px-6 py-2 rounded-full inline-block shadow-lg">
+                    <i class="fas fa-bolt mr-2"></i>ŞOK ENDİRİMLƏR
+                </div>
+                <p class="mt-2 text-lg">Müddət məhduddur!</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+        <!-- Discount Banner -->
+        <div class="bg-white rounded-2xl shadow-2xl p-8 mb-12 text-center relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-purple-500 to-pink-500"></div>
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">ŞOK ENDİRİMLƏR DAVAM EDİR!</h2>
+            <p class="text-xl text-gray-600 mb-8">Yay tətilində biliklərinizi artırın, xüsusi qiymətlərdən faydalanın!</p>
+            
+            <!-- Countdown Timer -->
+            <div class="flex justify-center space-x-4 mb-8">
+                <div class="countdown-box rounded-xl p-4 text-center w-20">
+                    <div class="text-3xl font-bold text-purple-700" id="days">03</div>
+                    <div class="text-gray-600">Gün</div>
+                </div>
+                <div class="countdown-box rounded-xl p-4 text-center w-20">
+                    <div class="text-3xl font-bold text-purple-700" id="hours">18</div>
+                    <div class="text-gray-600">Saat</div>
+                </div>
+                <div class="countdown-box rounded-xl p-4 text-center w-20">
+                    <div class="text-3xl font-bold text-purple-700" id="minutes">45</div>
+                    <div class="text-gray-600">Dəq</div>
+                </div>
+                <div class="countdown-box rounded-xl p-4 text-center w-20">
+                    <div class="text-3xl font-bold text-purple-700" id="seconds">22</div>
+                    <div class="text-gray-600">San</div>
+                </div>
+            </div>
+            
+            <p class="text-2xl font-semibold text-red-600 animate-pulse">SON GÜNDÜR! İNDİ QEYDİYYATDAN KEÇİN!</p>
+        </div>
+
+        <!-- Courses Section -->
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">Qiymətlər</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+            <!-- Math -->
+            <div class="bg-white rounded-2xl shadow-xl p-6 card-hover relative">
+                <div class="discount-badge text-white font-bold px-4 py-2 rounded-full">ENDİRİM</div>
+                <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fas fa-calculator text-blue-600 text-3xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800 mb-2">Riyaziyyat</h3>
+                <div class="mb-4">
+                    <span class="text-gray-500 line-through text-lg">30 AZN</span>
+                    <span class="text-3xl font-bold text-red-600 ml-3">25 AZN</span>
+                </div>
+                <p class="text-gray-600 mb-6">Məntiqi düşüncə və problem həll etmə bacarıqlarını inkişaf etdirin.</p>
+                <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-xl transition duration-300">Qeydiyyat</button>
+            </div>
+            
+            <!-- English -->
+            <div class="bg-white rounded-2xl shadow-xl p-6 card-hover relative">
+                <div class="discount-badge text-white font-bold px-4 py-2 rounded-full">ENDİRİM</div>
+                <div class="w-16 h-16 bg-green-100 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fas fa-language text-green-600 text-3xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800 mb-2">İngilis dili</h3>
+                <div class="mb-4">
+                    <span class="text-gray-500 line-through text-lg">30 AZN</span>
+                    <span class="text-3xl font-bold text-red-600 ml-3">25 AZN</span>
+                </div>
+                <p class="text-gray-600 mb-6">Beynəlxalq dil bilikləri ilə gələcəyinizi parlaq edin.</p>
+                <button class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-xl transition duration-300">Qeydiyyat</button>
+            </div>
+            
+            <!-- Informatics -->
+            <div class="bg-white rounded-2xl shadow-xl p-6 card-hover relative">
+                <div class="discount-badge text-white font-bold px-4 py-2 rounded-full">ENDİRİM</div>
+                <div class="w-16 h-16 bg-purple-100 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fas fa-laptop-code text-purple-600 text-3xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800 mb-2">İnformatika</h3>
+                <div class="mb-4">
+                    <span class="text-gray-500 line-through text-lg">30 AZN</span>
+                    <span class="text-3xl font-bold text-red-600 ml-3">25 AZN</span>
+                </div>
+                <p class="text-gray-600 mb-6">Texnologiya dünyasına ilk addımlarınızı atın.</p>
+                <button class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 rounded-xl transition duration-300">Qeydiyyat</button>
+            </div>
+            
+            <!-- Programming -->
+            <div class="bg-white rounded-2xl shadow-xl p-6 card-hover relative">
+                <div class="discount-badge text-white font-bold px-4 py-2 rounded-full">BÖYÜK ENDİRİM</div>
+                <div class="w-16 h-16 bg-red-100 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fas fa-code text-red-600 text-3xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800 mb-2">Proqramlaşdırma</h3>
+                <div class="mb-4">
+                    <span class="text-gray-500 line-through text-lg">90 AZN</span>
+                    <span class="text-3xl font-bold text-red-600 ml-3">60 AZN</span>
+                </div>
+                <p class="text-gray-600 mb-6">Gələcəyin peşəsi olan proqramlaşdırmanı öyrənin.</p>
+                <button class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-xl transition duration-300">Qeydiyyat</button>
+            </div>
+        </div>
+
+        <!-- Why Us Section -->
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">Niyə Məhz Biz?</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 mb-16">
+            <div class="bg-white rounded-2xl p-6 text-center shadow-lg">
+                <div class="feature-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-video text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Video Arxiv</h3>
+                <p class="text-gray-600">Dərslər YouTube kanalında yerləşdirilir.</p>
+            </div>
+            
+            <div class="bg-white rounded-2xl p-6 text-center shadow-lg">
+                <div class="feature-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-chart-line text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Aylıq Sınaqlar</h3>
+                <p class="text-gray-600">Bilik səviyyəsinin mütəmadi ölçülməsi.</p>
+            </div>
+            
+            <div class="bg-white rounded-2xl p-6 text-center shadow-lg">
+                <div class="feature-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-users text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Valideyn Nəzarəti</h3>
+                <p class="text-gray-600">Valideynlərə mütəmadi hesabatların verilməsi.</p>
+            </div>
+            
+            <div class="bg-white rounded-2xl p-6 text-center shadow-lg">
+                <div class="feature-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-gamepad text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Dərs Yox, Əyləncə</h3>
+                <p class="text-gray-600">Oyunlar və interaktiv metodlarla tədris.</p>
+            </div>
+            
+            <div class="bg-white rounded-2xl p-6 text-center shadow-lg">
+                <div class="feature-icon w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-award text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Sertifikat</h3>
+                <p class="text-gray-600">Kursu bitirən hər şagird sertifikat alır.</p>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl shadow-2xl p-10 text-center text-white mb-12">
+            <h2 class="text-4xl font-bold mb-4">Gələcəyinizi Bizimlə Qurun!</h2>
+            <p class="text-xl mb-8 opacity-90">Endirimlərdən faydalanmaq üçün indi qeydiyyatdan keçin. Yerler məhduddur!</p>
+            <button class="pulse-button bg-white text-purple-700 text-2xl font-bold px-10 py-5 rounded-2xl hover:bg-gray-100 transition duration-300">
+                <i class="fas fa-user-plus mr-3"></i>İNDİ QEYDİYYATDAN KEÇ
+            </button>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6">Əlaqə Vasitələri</h2>
+            <div class="flex flex-col md:flex-row items-center justify-center space-y-6 md:space-y-0 md:space-x-12">
+                <div class="flex items-center">
+                    <div class="w-14 h-14 bg-gradient-to-br from-purple-400 to-pink-400 rounded-full flex items-center justify-center mr-4">
+                        <i class="fab fa-instagram text-white text-2xl"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-gray-600">Instagram</p>
+                        <a href="https://instagram.com/bright_mind_kurs" target="_blank" class="text-2xl font-bold text-purple-700 hover:text-purple-900">@bright_mind_kurs</a>
+                    </div>
+                </div>
+                
+                <div class="flex items-center">
+                    <div class="w-14 h-14 bg-gradient-to-br from-blue-400 to-cyan-400 rounded-full flex items-center justify-center mr-4">
+                        <i class="fas fa-phone-alt text-white text-2xl"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-gray-600">Telefon</p>
+                        <a href="tel:+994123456789" class="text-2xl font-bold text-blue-700 hover:text-blue-900">+994 12 345 67 89</a>
+                    </div>
+                </div>
+                
+                <div class="flex items-center">
+                    <div class="w-14 h-14 bg-gradient-to-br from-green-400 to-teal-400 rounded-full flex items-center justify-center mr-4">
+                        <i class="fas fa-envelope text-white text-2xl"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-gray-600">E-poçt</p>
+                        <a href="mailto:info@brightmind.az" class="text-2xl font-bold text-green-700 hover:text-green-900">info@brightmind.az</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-lg mb-4">© 2023 Bright Mind Kursu. Bütün hüquqlar qorunur.</p>
+            <p class="text-gray-400">Bu sayt kurs təqdimatı üçün hazırlanmışdır.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Countdown Timer -->
+    <script>
+        // Set the date we're counting down to (3 days from now)
+        const countDownDate = new Date();
+        countDownDate.setDate(countDownDate.getDate() + 3);
+        
+        // Update the count down every 1 second
+        const x = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = countDownDate - now;
+            
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            
+            document.getElementById("days").innerHTML = days < 10 ? "0" + days : days;
+            document.getElementById("hours").innerHTML = hours < 10 ? "0" + hours : hours;
+            document.getElementById("minutes").innerHTML = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerHTML = seconds < 10 ? "0" + seconds : seconds;
+            
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("days").innerHTML = "00";
+                document.getElementById("hours").innerHTML = "00";
+                document.getElementById("minutes").innerHTML = "00";
+                document.getElementById("seconds").innerHTML = "00";
+            }
+        }, 1000);
+        
+        // Registration button click handler
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('Qeydiyyat')) {
+                button.addEventListener('click', function() {
+                    alert('Qeydiyyat uğurla başladı! Sizi tezliklə əlaqə saxlayacağıq.');
+                });
+            }
+        });
+        
+        // CTA button click handler
+        document.querySelector('.pulse-button').addEventListener('click', function() {
+            alert('Əla! Sizi qeydiyyat səhifəsinə yönləndiririk...');
+        });
+    </script>
+</body>
+</html>
